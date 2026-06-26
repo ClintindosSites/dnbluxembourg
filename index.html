@@ -1,783 +1,1159 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>Empréstimo Pessoal e Empresarial em Portugal - DNB Luxembourg SA</title>
+    <title>
+      Empréstimo Pessoal e Empresarial em Portugal - DNB Luxembourg SA
+    </title>
 
     <!-- META SEO -->
-    <meta name="description" content="A DNB Luxembourg SA oferece empréstimos pessoais e empresariais com condições competitivas em Portugal. Solicite já seu crédito e conquiste suas metas financeiras!">
+    <meta
+      name="description"
+      content="A DNB Luxembourg SA oferece empréstimos pessoais e empresariais com condições competitivas em Portugal. Solicite já seu crédito e conquiste suas metas financeiras!"
+    />
 
-    <meta name="keywords" content="empréstimo pessoal Portugal, empréstimo empresarial Portugal, crédito para empresas, financiamento empresarial, empréstimos online, taxas de juros">
+    <meta
+      name="keywords"
+      content="empréstimo pessoal Portugal, empréstimo empresarial Portugal, crédito para empresas, financiamento empresarial, empréstimos online, taxas de juros"
+    />
 
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="index, follow" />
 
-    <meta name="author" content="DNB Luxembourg SA">
+    <meta name="author" content="DNB Luxembourg SA" />
 
-
-     <!--Open Graph-->
-     <meta property="og:title" content="Empréstimo Pessoal e Empresarial em Portugal - DNB Luxembourg SA">
-     <meta property="og:description" content="Empréstimos com condições especiais para você e sua empresa em Portugal. Confira as opções de crédito da DNB Luxembourg SA.">
-     <meta property="og:image" content="https://www.dnbluxemburg.com/assets/icons/logo.png">
-     <meta property="og:url" content="https://dnbluxemburg.com">
-     <meta property="og:type" content="website">
+    <!--Open Graph-->
+    <meta
+      property="og:title"
+      content="Empréstimo Pessoal e Empresarial em Portugal - DNB Luxembourg SA"
+    />
+    <meta
+      property="og:description"
+      content="Empréstimos com condições especiais para você e sua empresa em Portugal. Confira as opções de crédito da DNB Luxembourg SA."
+    />
+    <meta
+      property="og:image"
+      content="https://www.dnbluxemburg.com/assets/icons/logo.png"
+    />
+    <meta property="og:url" content="https://dnbluxemburg.com" />
+    <meta property="og:type" content="website" />
 
     <!--Twitter Card Tags-->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Empréstimo Pessoal e Empresarial em Portugal - DNB Luxembourg SA">
-    <meta name="twitter:description" content="DNB Luxembourg SA oferece empréstimos pessoais e empresariais com condições competitivas em Portugal. Confira nossas opções de crédito!">
-    <meta name="twitter:image" content="http://dnbluxemburg.com/assets/icons/logo.png">
-     <!-- Fim do META SEO-->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Empréstimo Pessoal e Empresarial em Portugal - DNB Luxembourg SA"
+    />
+    <meta
+      name="twitter:description"
+      content="DNB Luxembourg SA oferece empréstimos pessoais e empresariais com condições competitivas em Portugal. Confira nossas opções de crédito!"
+    />
+    <meta
+      name="twitter:image"
+      content="http://dnbluxemburg.com/assets/icons/logo.png"
+    />
+    <!-- Fim do META SEO-->
 
-    
-    <link rel="stylesheet" href="./style.css">
-    <link rel="icon" href="./assets/icons/logo.png">
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="icon" href="./assets/icons/logo.png" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />  
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+      integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
 
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-</head>
-<body>
+  </head>
+  <body>
     <header>
-        <div class="hello"><span>Faça Uma Simulação do Seu Crédito Pessoal ou Empresarial Hoje Mesmo!</span></div>
-        <div class="headder">
-            
-            <div class="logo" data-target="inicio" >
-                <img  src="./assets/icons/logo.png" alt="Logo Crédito Financeira">
-            </div>
-            <div class="nav">
-                <ul class="ul-1">
-                    <li data-target="creditoRapido">Crédito Rápido</li>
-                    <li data-target="emprestimos">Empréstimos</li>
-                    <li data-target="informations">Informações</li>
-                    
-                </ul>
-                <ul class="ul-2">
-                    <li id="faleConosco">
-                        Fale Conosco
-                        <ul id="contatoOpcoes" style="display:none;">
-                            <li>
-                                <a href="tel:+553135828296">
-                                    <img src="./assets/icons/telephone.svg" alt="">+55 (31) 3582-8296 <br>
-                                    <small>Chamada</small>
-                                </a>
-                            </li>
-                            <li>
-                                <a href="https://wa.me/553135828296/">
-                                    <img src="./assets/icons/whatsapp-2.svg" alt="">+55 (31) 3582-8296<br>
-                                    <small>WhatsApp</small>
-                                </a>
-                            </li>
-                        </ul>
-                    </li>
-                    <li class="simule-ja modalSimulator">Faça Uma Simulação</li>
-                </ul>
-            </div>
+      <div class="hello">
+        <span
+          >Faça Uma Simulação do Seu Crédito Pessoal ou Empresarial Hoje
+          Mesmo!</span
+        >
+      </div>
+      <div class="headder">
+        <div class="logo" data-target="inicio">
+          <img src="./assets/icons/logo.png" alt="Logo Crédito Financeira" />
         </div>
-        
+        <div class="nav">
+          <ul class="ul-1">
+            <li data-target="creditoRapido">Crédito Rápido</li>
+            <li data-target="emprestimos">Empréstimos</li>
+            <li data-target="informations">Informações</li>
+          </ul>
+          <ul class="ul-2">
+            <li id="faleConosco">
+              Fale Conosco
+              <ul id="contatoOpcoes" style="display: none">
+                <li>
+                  <a href="tel:+553135828296">
+                    <img src="./assets/icons/telephone.svg" alt="" />+55 (31)
+                    3582-8296 <br />
+                    <small>Chamada</small>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://wa.me/553135828296/">
+                    <img src="./assets/icons/whatsapp-2.svg" alt="" />+55 (31)
+                    3582-8296<br />
+                    <small>WhatsApp</small>
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li class="simule-ja modalSimulator">Faça Uma Simulação</li>
+          </ul>
+        </div>
+      </div>
     </header>
     <main>
-        <section class="heros" id="inicio">
-            <div class="hero">
-                <div class="hero-text">
-                    <h1>Crédito Pessoal e Empresas Online</h1>
-                    <p>
-                        Consiga um empréstimo pessoal e para sua empresa online. <br>
-                        Comparamos as principais ofertas do mercado. <br>
-                        Processo simples e com resposta imediata. <br>
-                        Com valores entre 30.000,00€ a 900.000,00€. 
-                    </p>
-                    <ul class="hero-list">
-                        <h3>Conte Conosco Se Você Busca:</h3>
-                        <li><img src="./assets/icons/check-square-fill.svg" alt="">Apoio Personalizado e Sem Custos</li>
-                        <li><img src="./assets/icons/check-square-fill.svg" alt="">Crédito Pessoal e Empresarial a Partir de 30.000€</li>
-                        <li><img src="./assets/icons/check-square-fill.svg" alt="">Dinheiro na Conta em 48 Horas</li>
-                    </ul>
-                </div>
-                <div class="hero-form">
-                        
-                    <form action="./php/enviar_email.php" method="POST" class="formm modal-content" id="contact-form">
-                        <h2>Faça uma Simulação</h2>
-                    
-                        <label for="nome">Nome:</label><br>
-                        <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required><br><br>
-                    
-                        <label for="email">Email:</label><br>
-                        <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required><br><br>
-                    
-                        <label for="celular">Telemóvel:</label><br>
-                        <input type="tel" id="celular" name="celular" placeholder="Digite seu telemóvel" required><br><br>
-                    
-                        <label for="valor">Valor:</label><br>
-                        <input type="text" placeholder="Insira o valor desejado" id="valor" name="valor" required><br><br>
-                    
-                        <label for="mensagem">Mensagem:</label><br>
-                        <textarea rows="5" cols="40" id="mensagem" name="mensagem" placeholder="Digite sua mensagem" required></textarea><br><br>
-                    
-                        <input class="simule-ja" type="submit" value="Enviar">
-                    </form>
-                    
-                    
-                    
-                </div>
-            </div>
-        </section>
-        <section class="simulador">
-            <div class="text-simulador">
-                <h2>Comparação das Melhores Condições de Juros</h2>
-                <h1>Adquira Seu Crédito Pessoal ou Empresarial Online com Facilidade</h1>
+      <section class="heros" id="inicio">
+        <div class="hero">
+          <div class="hero-text">
+            <h1>Crédito Pessoal e Empresas Online</h1>
+            <p>
+              Consiga um empréstimo pessoal e para sua empresa online. <br />
+              Comparamos as principais ofertas do mercado. <br />
+              Processo simples e com resposta imediata. <br />
+              Com valores entre 30.000,00€ a 900.000,00€.
+            </p>
+            <ul class="hero-list">
+              <h3>Conte Conosco Se Você Busca:</h3>
+              <li>
+                <img src="./assets/icons/check-square-fill.svg" alt="" />Apoio
+                Personalizado e Sem Custos
+              </li>
+              <li>
+                <img src="./assets/icons/check-square-fill.svg" alt="" />Crédito
+                Pessoal e Empresarial a Partir de 30.000€
+              </li>
+              <li>
+                <img
+                  src="./assets/icons/check-square-fill.svg"
+                  alt=""
+                />Dinheiro na Conta em 48 Horas
+              </li>
+            </ul>
+          </div>
+          <div class="hero-form">
+            <form
+              action="./php/enviar_email.php"
+              method="POST"
+              class="formm modal-content"
+              id="contact-form"
+            >
+              <h2>Faça uma Simulação</h2>
 
-                <p>
-                    Com o DNB, você não precisa mais contatar vários bancos e perder tempo. Nós simplificamos o processo para você.
-                </p>
-                
-                <p>
-                    Ao comparar propostas de diversas entidades parceiras, encontramos o empréstimo pessoal e empresarial ideal para cada cliente.
-                </p>
-                
-                <p>
-                    Utilize nosso simulador de crédito online e deixe o restante com nossa equipe. Nós cuidamos de todo o processo para você.
-                </p>
-                
-                <div class="simule-ja modalSimulator">Simular Já</div>
-            </div>
-            <div class="bancos-simulador">
-                <img src="./assets/images/euro-casal.svg" alt="">
-            </div>
-        </section>
-        <section class="ofertas">
-            <h1>Nossa Oferta de Crédito Pessoal e Empresarial Rápido:</h1>
+              <label for="nome">Nome:</label><br />
+              <input
+                type="text"
+                id="nome"
+                name="nome"
+                placeholder="Digite seu nome"
+                required
+              /><br /><br />
 
+              <label for="email">Email:</label><br />
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Digite seu e-mail"
+                required
+              /><br /><br />
 
-            <div class="bank-oferta">
-                <div class="bank-title">
-                    <div class="bank-img"><img src="./assets/icons/logo.png" alt=""></div>
-                    <div class="bank-infos">
-                        <h2>Crédito Rápido e Seguro para Pessoas e Empresas</h2>
+              <label for="celular">Telemóvel:</label><br />
+              <input
+                type="tel"
+                id="celular"
+                name="celular"
+                placeholder="Digite seu telemóvel"
+                required
+              /><br /><br />
 
-                        <p>
-                            O DNB tem se dedicado ao avanço contínuo do mercado financeiro, participando ativamente em iniciativas de regulação e boas práticas. A nossa equipe de liderança está envolvida em grupos de trabalho relevantes, oferecendo conhecimentos especializados para a criação e atualização de normas essenciais. Desde o início, o DNB tem apoiado publicamente essas iniciativas em eventos do setor, colaborado com pesquisas e contribuído com informações valiosas para consultas relacionadas a práticas de crédito e financiamento.
-                        </p>
-                        
-                        <ul>
-                            <li>Autorizado pelo Banco de Portugal</li>
-                            <li>Taxas de juros competitivas em relação ao mercado português</li>
-                            <li>Focado no mercado português</li>
-                            <li>Oferecemos crédito tanto para empresas quanto para indivíduos em Portugal</li>
-                        </ul>
-                        
-                    </div>
+              <label for="valor">Valor:</label><br />
+              <input
+                type="text"
+                placeholder="Insira o valor desejado"
+                id="valor"
+                name="valor"
+                required
+              /><br /><br />
 
-                </div>
-                <hr>
-                <div class="bank-price">
-                    <ul>
-                        <li>
-                            <h4>Quantia:</h4>
-                            <p>30.000€ - 900.000€</p>
-                        </li>
-                        <li>
-                            <h4>TAN:</h4>
-                            <P>Desde 1,88%</P>
-                        </li>
-                        <li>
-                            <h4>TAEG:</h4>
-                            <P>Desde 2,65%</P>
-                        </li>
-                    </ul>
-                    <div class="bank-price-action">
-                        <div class="bank-action simule-ja modalSimulator">Simular Já</div>
-                        <p>Comparamos ofertas de várias entidades.</p>
-                    </div>
-                </div>
-                <hr>
-                <div class="bank-footer">
-                    <p>
-                        <strong>Exemplo Representativo:</strong> TAEG 8,5% - Para um financiamento de 10.000€, com um prazo de 84 meses, a mensalidade corresponde a 160,08€. TAN 8,50%. MTIC de 13.986,72€. Prazo mínimo de 12 meses e máximo de 120 meses. TAEG a partir de 3,3% até ao máximo de 15,8%. Montante a financiar entre 2.500€ e 75.000€.
+              <label for="mensagem">Mensagem:</label><br />
+              <textarea
+                rows="5"
+                cols="40"
+                id="mensagem"
+                name="mensagem"
+                placeholder="Digite sua mensagem"
+                required
+              ></textarea
+              ><br /><br />
 
-                    </p>
-                    <span style="color: #fd7e14; font-weight: 540;" class="toggle-details">Mais Detalhes</span>
-                </div>
-                <div class="bank-details">
-                    <div class="detalhes">
-                        <div class="detalhe-1">
-                                
-                                <div class="detalhe-01">
-                                    <div class="euro-box">
-                                        <div class="euro-circle">
-                                            <img src="./assets/icons/currency-euro.svg" alt="">
-                                        </div>
-                                    </div>
-                                    <div class="detalhe-price">
-                                        <h4>30.000€ - 900.000€</h4>
-                                        <p>Montante</p>
-                                    </div>
-                                </div>
-
-                                <div class="detalhe-01 dtl-02">
-                                    <div class="euro-box">
-                                        <img src="./assets/icons/calendar3.svg" alt="">
-                                    </div>
-                                    <div class="detalhe-price">
-                                        <h4>12 - 360 Meses</h4>
-                                        <p>Prazo de Pagamento</p>
-                                    </div>
-                                </div>
-
-                            </div>
-                    </div>
-                    <div class="detalhe-flex">
-                            
-                        <div class="detalhe-2">
-                                <ul>
-                                    <li><img src="./assets/icons/check-square-fill.svg" alt="">Permite Assinatura Digital</li>
-                                    <li><img src="./assets/icons/check-square-fill.svg" alt="">Soluções de Crédito Consolidado</li>
-                                    <li><img src="./assets/icons/check-square-fill.svg" alt="">Taxas e Mensalidades Fixas</li>
-                                    <li><img src="./assets/icons/check-square-fill.svg" alt="">Várias Finalidades</li>
-                                </ul>
-                        </div>
-                        <div class="detalhe-3">
-                                <ul>
-                                    <li><p>Desde</p> <span>2015</span></li>
-                                    <li><p>Montantes de Financiamento</p><span>30,000€ - 900,000€</span></li>
-                                    <li><p>Prazos de Pagamento</p><span>12 - 360 Meses</span></li>
-                                    <li><p>Tempo de Aprovação</p><span>24 Horas Úteis</span></li>
-                                    <li><p>TAN</p><span>Desde 1,88%</span></li>
-                                    <li><p>TAEG</p><span>Desde 2,65%</span></li>
-                                    <li><p>Assinatura Digital</p><span>Sim</span></li>
-                                </ul>
-                        </div>
-                    </div>
-                    
-                </div>
-            </div>
-        </section>
-        <section class="services" id="creditoRapido">
-            <div class="questions">
-                <h1>Porque Deve Escolher o DNB?</h1>
-                <div class="quests">
-                    <div class="quest">
-                        <img src="./assets/icons/financiamento-credito-pessoal-online-1.svg" alt="">
-                        <h2>45M €</h2>
-                        <P>Financiados em 2023.</P>
-                    </div>
-                    <div class="quest">
-                        <img src="./assets/icons/familias-pedem-credito-pessoal-1.svg" alt="">
-                        <h2>+ De 7.000 Portugueses</h2>
-                        <P>Ajudados e satisfeitos com os serviços.</P>
-                    </div>
-                    <div class="quest">
-                        <img src="./assets/icons/queixas-credito-pessoal-online-portal-1.svg" alt="">
-                        <h2>0</h2>
-                        <P>Reclamações no Portal da Queixa.</P>
-                    </div>
-                </div>
-                <div class="informations">
-                    <div class="information">
-                        <h2>CRÉDITO RÁPIDO</h2>
-                        <p>
-                            Oferecemos crédito rápido para atender às suas necessidades pessoais e empresariais de forma ágil e segura. Com um processo simplificado e menos burocrático, nosso serviço é ideal para quem precisa de dinheiro com urgência, seja para quitar dívidas, investir em um negócio ou enfrentar emergências inesperadas. Trabalhamos com taxas competitivas e prazos flexíveis, garantindo que você encontre a solução financeira que melhor se adapta ao seu perfil.
-                        </p>
-                        
-                    </div>
-                    <div class="information">
-                        <h2>TAXAS FIXAS</h2>
-                        <p>
-                            Oferecemos taxas fixas para crédito pessoal e empresarial, com prazos de até 360 meses, facilitando o seu planejamento financeiro a longo prazo. Com essa opção, você pode dividir o pagamento em parcelas mensais acessíveis que se ajustam ao seu orçamento, sem se preocupar com variações nas taxas de juros ao longo do tempo. Essa modalidade é ideal para quem busca estabilidade e previsibilidade nas finanças, permitindo um controle mais eficaz e tranquilo das despesas.
-                        </p>
-                    </div>
-                    <div class="information">
-                        <h2>Soluções Sem Hipotecas</h2>
-                        <p>
-                            Oferecemos soluções financeiras sem hipotecas, tanto para crédito pessoal quanto empresarial. Proporcionamos alternativas práticas e acessíveis para quem busca financiamento sem comprometer seu patrimônio. Seja para consolidar dívidas, realizar um projeto pessoal ou empresarial, ou enfrentar uma emergência, nossas opções são desenvolvidas para oferecer flexibilidade e segurança. Entendemos que cada cliente tem necessidades únicas, e estamos prontos para criar planos personalizados que se ajustem às suas condições financeiras, garantindo tranquilidade e suporte em cada etapa do processo. Confie em nós para encontrar a solução ideal sem a necessidade de hipotecas.
-                        </p>
-                    </div>
-                </div>
-                <div class="simula-cred white-box">
-                    <h3>Crédito Pessoal e Empresarial Online</h3>
-                    <h2 class="sim-cre-h2">Como Funciona a Simulação de Crédito?</h2>
-                    <div class="simulations">
-                        
-                        <div class="simulation">
-                            <img src="./assets/icons/u_clipboard-notes.svg" alt="">
-                            <h2>Simule Sem Compromisso</h2>
-                            <p>
-                                Utilize nosso simulador de crédito online para pessoal e empresarial. Informe seus dados e receba uma resposta imediata sobre sua capacidade de obter um empréstimo, sem qualquer compromisso.
-                            </p>
-
-                        </div>
-                        <div class="simulation">
-                            <img src="./assets/icons/u_file-check-alt.svg" alt="">
-                            <h2>Submeta Seus Documentos</h2>
-                            <p>
-                                Envie seus documentos da forma que preferir: em PDF ou fotografia. Esse passo é essencial para que possamos apresentar a melhor proposta de crédito pessoal ou empresarial para você.
-                            </p>
-                            
-                        </div>
-                        <div class="simulation">
-                            <img src="./assets/icons/u_folder-heart.svg" alt="">
-                            <h2>Receba a Melhor Proposta</h2>
-                            <p>
-                                Após comparar diversas instituições para crédito pessoal e empresarial online, enviamos a você a melhor proposta disponível. A decisão final de aceitar o empréstimo é totalmente sua.
-                            </p>
-                            
-                        </div>
-                        <div class="simulation">
-                            <img src="./assets/icons/u_money-withdrawal.svg" alt="">
-                            <h2>Receba o Dinheiro na Conta Rapidamente</h2>
-                            <p>
-                                Ao optar pelo crédito pessoal ou empresarial, você pode ter o dinheiro disponível na sua conta em apenas 48 horas úteis, sem precisar sair de casa. Nosso processo é 100% online, com assinatura digital, garantindo agilidade e comodidade.
-                            </p>                          
-
-                        </div>
-                    </div>  
-                    <div class="simule-ja simule-ja-2 modalSimulator">SIMULAR JÁ</div> 
-                </div> 
-            </div>
-            
-        </section>
-        <section class="emprestimos" id="emprestimos">
-            <div class="emprestimos-2">
-                <h3>CRÉDITO PESSOAL e EMPRESARIAL</h3>
-                <h2 class="sim-cred-h2">Tipos de Empréstimo Pessoal e Empresarial</h2>
-                <div class="emprestimos-lista">
-                    <div class="emprestimos-3">
-                        <div class="emprestimos-03">
-                            <h3>Automóvel ou Moto</h3>
-                            <p>
-                                Vai comprar um carro ou uma moto? Já considerou um modelo elétrico? Seja novo ou usado, podemos ajudar você a economizar na prestação e tornar a compra mais acessível.
-                            </p>
-                            
-                        <span class="saibaMais">Saiba Mais</span>
-                        </div>
-                        <div class="emprestimos-img">
-                            <img src="./assets/icons/001-car-1.svg" alt="">
-                        </div>
-                    </div>
-                    <div class="emprestimos-3">
-                        <div class="emprestimos-03">
-                            <h3>Obras</h3>
-                            <p>
-                                Um <strong>crédito para obras</strong> permite iniciar seu projeto de renovação ou construção com mais rapidez, mesmo que você não tenha todo o capital disponível no momento.
-                            </p>
-                            
-                        <span class="saibaMais">Saiba Mais</span>
-                        </div>
-                        <div class="emprestimos-img">
-                            <img src="./assets/icons/006-crane.svg" alt="">
-                        </div>
-                    </div>
-                    <div class="emprestimos-3">
-                        <div class="emprestimos-03">
-                            <h3>Formação</h3>
-                            <p>
-                                Está pensando em cursar uma licenciatura ou um curso profissional? Com um <strong>crédito estudantil</strong>, você pode investir na sua formação com confiança e sem hesitações.
-                            </p>
-                            
-                            <span class="saibaMais">Saiba Mais</span>
-                        </div>
-                        <div class="emprestimos-img">
-                            <img src="./assets/icons/icone-credito-estudante.svg" alt="">
-                        </div>
-                    </div>
-                    <div class="emprestimos-3">
-                        <div class="emprestimos-03">
-                            <h3>Casamento</h3>
-                            <p>
-                                Está planejando o casamento dos seus sonhos e prefere não tocar nas suas economias? Um <strong>crédito pessoal</strong> pode ser a solução ideal para tornar seu grande dia realidade sem comprometer suas poupanças.
-                            </p>
-                            
-                            <span class="saibaMais">Saiba Mais</span>
-                        </div>
-                        <div class="emprestimos-img">
-                            <img src="./assets/icons/credito-para-casamento-icone.svg" alt="">
-                        </div>
-                    </div>
-                    <div class="emprestimos-3 hidden">
-                        <div class="emprestimos-03">
-                            <h3>Férias</h3>
-                            <p>
-                                Vai tirar umas férias e prefere não usar suas economias? Este <strong>crédito pessoal</strong> pode ser a solução ideal para financiar sua viagem e atender a outras necessidades, sem comprometer suas poupanças.
-                            </p>
-                            
-                            <span class="saibaMais">Saiba Mais</span>
-                        </div>
-                        <div class="emprestimos-img">
-                            <img src="./assets/icons/004-beach.svg" alt="">
-                        </div>
-                    </div>
-                    <div class="emprestimos-3 hidden">
-                        <div class="emprestimos-03">
-                            <h3>Crédito Rápido</h3>
-                            <p>
-                                Precisa de um crédito online de forma imediata? Explore nossas soluções de <strong>crédito pessoal rápido</strong>, simule suas opções e obtenha a melhor proposta de financiamento com agilidade.
-                            </p>
-                            
-                            <span class="saibaMais">Saiba Mais</span>
-                        </div>
-                        <div class="emprestimos-img">
-                            <img src="./assets/icons/icone-credito-rapido.png.webp" alt="">
-                        </div>
-                    </div>
-                    <div class="emprestimos-3 hidden">
-                        <div class="emprestimos-03">
-                            <h3>Eletrodomésticos e Tecnologia</h3>
-                            <p>
-                                Seja para adquirir um único eletrodoméstico ou para renovar completamente um ambiente, esta é a solução ideal para atender às suas necessidades.
-                            </p>
-                            
-                            <span class="saibaMais">Saiba Mais</span>
-                        </div>
-                        <div class="emprestimos-img">
-                            <img src="./assets/icons/003-iron.svg" alt="">
-                        </div>
-                    </div>
-                    <div class="emprestimos-3 hidden">
-                        <div class="emprestimos-03">
-                            <h3>Mobiliário e Decoração</h3>
-                            <p>
-                                Seja para a sala, o quarto, o jardim ou qualquer outro ambiente da sua casa, um <strong>crédito para mobiliário e decoração</strong> pode ser a solução perfeita para transformar seu lar de acordo com seu estilo e necessidades.
-                            </p>
-
-                            <span class="saibaMais">Saiba Mais</span>
-                        </div>
-                        <div class="emprestimos-img">
-                            <img src="./assets/icons/002-sofa.svg" alt="">
-                        </div>
-                    </div>
-                    <div class="emprestimos-3 hidden">
-                        <div class="emprestimos-03">
-                            <h3>Saúde</h3>
-                            <p>
-                                Está buscando um empréstimo para uma cirurgia plástica ou para cobrir consultas médicas? Descubra nossas soluções de crédito dedicadas à saúde e escolha a opção que melhor atende às suas necessidades.
-                            </p>
-                            <span class="saibaMais">Saiba Mais</span>
-                        </div>
-                        <div class="emprestimos-img">
-                            <img src="./assets/icons/icone_credito_saude.svg" alt="">
-                        </div>
-                    </div>
-                    <div class="emprestimos-3 hidden">
-                        <div class="emprestimos-03">
-                            <h3>Outros</h3>
-                            <p>
-                                Um crédito pessoal pode ser utilizado para diversas finalidades, e você não precisa especificá-las. Um <strong>crédito sem finalidade específica</strong> é a solução ideal para quem busca flexibilidade e privacidade na utilização dos recursos.
-                            </p>                            
-                            <span class="saibaMais">Saiba Mais</span>
-                        </div>
-                        <div class="emprestimos-img">
-                            <img src="./assets/icons/005-packaging.svg" alt="">
-                        </div>
-                    </div>
-                </div>
-                <span class="ler-mais">Ler Mais</span>
-            </div>
-
-        </section>
-        <section class="security" id="informations">
-            <div class="security-2">
-                <div class="security-01">
-                    <h1>É Seguro Solicitar Empréstimo Pessoal e Empresarial Online?</h1>
-                <p>
-                    Solicitar crédito pessoal ou empresarial online é agora uma alternativa segura e prática, permitindo que você faça tudo sem sair de casa e sem enfrentar longas esperas em balcões.
-                </p>
-                <p>
-                    Obter uma <span style="color: #fd7e14;">linha de crédito online</span> ou um <strong>empréstimo pessoal ou empresarial online é seguro</strong>, desde que você faça isso através de um intermediário de crédito autorizado e vinculado ao <span style="color: #fd7e14;">Banco de Portugal</span>.
-                </p>
-                <p>
-                    Ao simular com o DNB, <strong>você pode ter total confiança na privacidade dos seus dados e documentos</strong>. Somos uma marca da Gestlifes, devidamente registrada junto à entidade reguladora.
-                </p>
-                <p>
-                    Para assinar o contrato, você pode utilizar a <strong>assinatura digital</strong>, um método seguro e simples que protege suas informações e facilita o processo.
-                </p>
-                <p>
-                    Ressaltamos que nosso serviço é totalmente gratuito e sem compromissos. Em nenhum momento pedimos dinheiro pelo nosso suporte.
-                </p>
-
-                </div>
-                <div class="security-02 shield">
-                    <img src="./assets/images/shield-security.png" alt="">
-                </div>
-            </div>
-            <div class="security-3">
-                <h1>Vantagens de Simular com DNB</h1>
-                <div class="security-03">
-                    <div class="vantagem">
-                        <div class="vantagens">
-                            <div class="vantagem-img">
-                                <img src="./assets/icons/simulador-credito-pessoal-online.svg" alt="">
-                            </div>
-                            <h2>Simulação 100% Online</h2>
-                            <p>
-                                Com o nosso simulador, você pode solicitar crédito pessoal e empresarial de forma totalmente online. Utilizando a assinatura digital, o processo é simples e intuitivo, permitindo que você obtenha o financiamento necessário sem sair de casa.
-                            </p>
-                            
-                        </div>
-                        <div class="vantagens">
-                           <div class="vantagem-img">
-                            <img src="./assets/icons/simulador-credito-pessoal-concessao.svg" alt="">
-                           </div>
-                           <h2>Resposta em 24 Horas</h2>
-                           <p>
-                               Utilize o nosso simulador online para obter propostas de crédito pessoal e empresarial com resposta imediata. Após a aprovação do seu pedido, o financiamento será transferido rapidamente para a sua conta, garantindo agilidade no processo.
-                           </p>
-                           
-                        </div>
-                        <div class="vantagens">
-                            <div class="vantagem-img">
-                                <img src="./assets/icons/simulador-credito-pessoal-seguro.svg" alt="">
-                            </div>
-                            <h2>Marca de Confiança</h2>
-                            <p>
-                                Nosso simulador é completamente seguro e confiável. Após a recepção da sua proposta de empréstimo, nossa equipe de especialistas fará uma análise detalhada do seu pedido e recomendará a melhor opção de crédito pessoal e empresarial para atender às suas necessidades específicas.
-                            </p>
-
-                        </div>
-                    </div>
-                </div>
-            </div>  
-            <div class="simule-ja modalSimulator">
-                Simular Já
-            </div>  
-        </section>
-        <section class="security">
-            <div class="security-2">
-                <div class="security-01">
-                    <h1>Crédito Pessoal e Empresarial em Portugal</h1>
-                    <p>
-                        De acordo com o <span style="color: #007272;">Banco de Portugal</span>, o crédito pessoal é utilizado para financiar a aquisição de bens e serviços, como equipamentos para o lar ou despesas com educação e saúde.
-                    </p>
-                    <p>
-                        Nos últimos 10 anos, o valor total de crédito ao consumo em Portugal tem apresentado um crescimento constante, subindo <strong>de 4.522 milhões de euros em 2013 para 7.565 milhões de euros em 2023</strong>.
-                    </p>
-                    <p>
-                        Além das diversas instituições financeiras e bancos credenciados, em 2022 <strong>43,9% do valor financiado em Portugal</strong> foi intermediado por entidades de crédito, que desempenham um papel crucial no mercado.
-                    </p>
-                    <p>
-                        Estes dados demonstram que, frequentemente, o empréstimo pessoal é uma solução essencial para os portugueses, permitindo financiar compras de alto valor e enfrentar desafios relacionados ao poder de compra.
-                    </p>
-
-                    
-                </div>
-                <div class="security-02 graphic">
-                    <img src="./assets/images/grafico.png" alt="">
-                </div>
-            </div>
-            <div class="security-2">
-                <div class="security-img">
-                    <h1>Como Funciona um Crédito Pessoal e Empresarial?</h1>
-                    <img src="./assets/images/secretaria.png" alt="">
-                </div>
-                <div class="security-01">
-                    <p>
-                        Solicitar um empréstimo pessoal ou empresarial online permite que você avance com seus projetos sem precisar adiar planos ou utilizar suas poupanças.
-                    </p>
-                    <p>
-                        E o melhor de tudo é que você <strong>pode escolher a finalidade mais adequada aos seus objetivos</strong>.
-                    </p>
-                    <p>
-                        De forma geral, ao solicitar um empréstimo pessoal ou empresarial, e dependendo da finalidade, você poderá:
-                    </p>
-                    <ul>
-                        <li><img src="./assets/icons/check-square-fill.svg" alt="">Obter financiamento entre 30.000€ e 900.000,00€</li>
-                        <li><img src="./assets/icons/check-square-fill.svg" alt="">Escolher prazos de pagamento que variam de 12 a 360 meses</li>
-                        <li><img src="./assets/icons/check-square-fill.svg" alt="">Concluir o processo de crédito 100% online</li>
-                        <li><img src="./assets/icons/check-square-fill.svg" alt="">Receber aprovação em até 24 horas úteis</li>
-                        <li><img src="./assets/icons/check-square-fill.svg" alt="">Garantir a liberação do financiamento em até 48 horas úteis</li>
-                    </ul>
-                    
-                </div>
-                
-            </div>
-            <div class="simule-ja modalSimulator">SIMULAR JÁ</div>
-        </section> 
-        <div class="security security-geral">
-            <div class="security-2">
-                <div class="security-01">
-                    <h1>Solicite Seu Crédito Pessoal e Empresarial com Segurança</h1>
-                    <p>
-                        Um crédito pessoal ou empresarial online pode ser a solução rápida para cobrir uma despesa inesperada ou para impulsionar um projeto importante.
-                    </p>
-                    <p>
-                        No entanto, é fundamental agir com responsabilidade ao solicitar um <strong>empréstimo</strong>. A facilidade de aprovação não deve ser o único critério na sua decisão.
-                    </p>
-                    <p>
-                        Para garantir que você toma uma decisão informada, considere os seguintes pontos ao solicitar seu crédito online:
-                    </p>
-                    <ul>
-                        <li>Escolha uma instituição de crédito licenciada e confiável</li>
-                        <li>Compare diferentes ofertas de crédito usando simuladores</li>
-                        <li>Leia com atenção a Ficha de Informação Normalizada (FIN)</li>
-                        <li>Opte por um crédito que esteja alinhado com sua situação financeira</li>
-                        <li>Avalie a possibilidade de contratar um seguro de crédito</li>
-                    </ul>
-                    <p>
-                        Estamos aqui para ajudar você a <strong>solicitar seu crédito pessoal ou empresarial online com responsabilidade e confiança</strong>.
-                    </p>
-                    <p>
-                        Oferecemos um <strong>suporte gratuito, contínuo e personalizado</strong> ao longo de todo o processo, garantindo que você tenha total segurança em cada etapa da aquisição do seu empréstimo online.
-                    </p>
-
-                </div>
-                <div class="security-img second-img">
-                    <img src="./assets/images/economize.svg" alt="">
-                </div>
-            </div>
-            <div class="simule-ja modalSimulator">SIMULAR JÁ</div>
+              <input class="simule-ja" type="submit" value="Enviar" />
+            </form>
+          </div>
         </div>
-        <section id="testimonials">
-        
-            <div id="testimonails_content">
-                <h2 class="section-title">Avaliações</h2>
-                <h3 class="section-subtitle">O que os clientes falam sobre nós</h3>
-            
-                <div class="feedbacks">
-                    <div id="feedback">
-                        <img src="./assets/images/testimonial.jpg" alt="" class="feedback-avatar">
-                        <div class="feedback-content">
-                            <p>
-                                Maria Silva
-                                <span>
-                                    <i class="fa-solid fa-star"></i>
-                                    <i class="fa-solid fa-star"></i>
-                                    <i class="fa-solid fa-star"></i>
-                                    <i class="fa-solid fa-star"></i>
-                                    <i class="fa-solid fa-star"></i>
-                                </span>
-                            </p>
-                            <p>
-                                Fiquei impressionada com a rapidez e a eficiência do serviço. O processo foi simples e transparente, e consegui o crédito que precisava sem complicações. Recomendo a todos!
-                            </p>
-                        </div>
-                    </div>
-                    <div id="feedback">
-                        <img src="./assets/images/testimonial.jpg" alt="" class="feedback-avatar">
-                        <div class="feedback-content">
-                            <p>
-                                João Pereira
-                                <span>
-                                    <i class="fa-solid fa-star"></i>
-                                    <i class="fa-solid fa-star"></i>
-                                    <i class="fa-solid fa-star"></i>
-                                    <i class="fa-solid fa-star"></i>
-                                    <i class="fa-solid fa-star"></i>
-                                </span>
-                            </p>
-                            <p>
-                                Ótima experiência! O atendimento foi excelente e todas as minhas dúvidas foram esclarecidas. Consegui o empréstimo com uma taxa muito competitiva. Muito satisfeito!
-                            </p>
-                        </div>
-                    </div>
-                    <div id="feedback">
-                        <img src="./assets/images/testimonial.jpg" alt="" class="feedback-avatar">
-                        <div class="feedback-content">
-                            <p>
-                                Ana Souza
-                                <span>
-                                    <i class="fa-solid fa-star"></i>
-                                    <i class="fa-solid fa-star"></i>
-                                    <i class="fa-solid fa-star"></i>
-                                    <i class="fa-solid fa-star"></i>
-                                    <i class="fa-solid fa-star"></i>
-                                </span>
-                            </p>
-                            <p>
-                                O serviço prestado superou minhas expectativas. A equipe foi muito atenciosa e profissional. Recebi o crédito rapidamente e estou muito contente com o resultado. Recomendo de olhos fechados! 
-                            </p>
-                        </div>
-                    </div>
-    
-                </div>
-                <div class="rate">
-                    <button class="button-rate" onclick="stars()">Ver mais avaliações</button>
-                </div> 
+      </section>
+      <section class="simulador">
+        <div class="text-simulador">
+          <h2>Comparação das Melhores Condições de Juros</h2>
+          <h1>
+            Adquira Seu Crédito Pessoal ou Empresarial Online com Facilidade
+          </h1>
+
+          <p>
+            Com o DNB, você não precisa mais contatar vários bancos e perder
+            tempo. Nós simplificamos o processo para você.
+          </p>
+
+          <p>
+            Ao comparar propostas de diversas entidades parceiras, encontramos o
+            empréstimo pessoal e empresarial ideal para cada cliente.
+          </p>
+
+          <p>
+            Utilize nosso simulador de crédito online e deixe o restante com
+            nossa equipe. Nós cuidamos de todo o processo para você.
+          </p>
+
+          <div class="simule-ja modalSimulator">Simular Já</div>
+        </div>
+        <div class="bancos-simulador">
+          <img src="./assets/images/euro-casal.svg" alt="" />
+        </div>
+      </section>
+      <section class="ofertas">
+        <h1>Nossa Oferta de Crédito Pessoal e Empresarial Rápido</h1>
+
+        <div class="bank-oferta">
+          <div class="bank-title">
+            <div class="bank-img">
+              <img src="./assets/icons/logo.png" alt="" />
             </div>
-            
-        </section>
-        
+            <div class="bank-infos">
+              <h2>Crédito Rápido e Seguro para Pessoas e Empresas</h2>
+
+              <p>
+                O DNB tem se dedicado ao avanço contínuo do mercado financeiro,
+                participando ativamente em iniciativas de regulação e boas
+                práticas. A nossa equipe de liderança está envolvida em grupos
+                de trabalho relevantes, oferecendo conhecimentos especializados
+                para a criação e atualização de normas essenciais. Desde o
+                início, o DNB tem apoiado publicamente essas iniciativas em
+                eventos do setor, colaborado com pesquisas e contribuído com
+                informações valiosas para consultas relacionadas a práticas de
+                crédito e financiamento.
+              </p>
+
+              <ul>
+                <li>Autorizado pelo Banco de Portugal</li>
+                <li>
+                  Taxas de juros competitivas em relação ao mercado português
+                </li>
+                <li>Focado no mercado português</li>
+                <li>
+                  Oferecemos crédito tanto para empresas quanto para indivíduos
+                  em Portugal
+                </li>
+              </ul>
+            </div>
+          </div>
+          <hr />
+          <div class="bank-price">
+            <ul>
+              <li>
+                <h4>Quantia:</h4>
+                <p>30.000€ - 900.000€</p>
+              </li>
+              <li>
+                <h4>TAN:</h4>
+                <p>Desde 1,88%</p>
+              </li>
+              <li>
+                <h4>TAEG:</h4>
+                <p>Desde 2,65%</p>
+              </li>
+            </ul>
+            <div class="bank-price-action">
+              <div class="bank-action simule-ja modalSimulator">Simular Já</div>
+              <p>Comparamos ofertas de várias entidades.</p>
+            </div>
+          </div>
+          <hr />
+          <div class="bank-footer">
+            <p>
+              <strong>Exemplo Representativo:</strong> TAEG 8,5% - Para um
+              financiamento de 10.000€, com um prazo de 84 meses, a mensalidade
+              corresponde a 160,08€. TAN 8,50%. MTIC de 13.986,72€. Prazo mínimo
+              de 12 meses e máximo de 120 meses. TAEG a partir de 3,3% até ao
+              máximo de 15,8%. Montante a financiar entre 2.500€ e 75.000€.
+            </p>
+            <span
+              style="color: #fd7e14; font-weight: 540"
+              class="toggle-details"
+              >Mais Detalhes</span
+            >
+          </div>
+          <div class="bank-details">
+            <div class="detalhes">
+              <div class="detalhe-1">
+                <div class="detalhe-01">
+                  <div class="euro-box">
+                    <div class="euro-circle">
+                      <img src="./assets/icons/currency-euro.svg" alt="" />
+                    </div>
+                  </div>
+                  <div class="detalhe-price">
+                    <h4>30.000€ - 900.000€</h4>
+                    <p>Montante</p>
+                  </div>
+                </div>
+
+                <div class="detalhe-01 dtl-02">
+                  <div class="euro-box">
+                    <img src="./assets/icons/calendar3.svg" alt="" />
+                  </div>
+                  <div class="detalhe-price">
+                    <h4>12 - 360 Meses</h4>
+                    <p>Prazo de Pagamento</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="detalhe-flex">
+              <div class="detalhe-2">
+                <ul>
+                  <li>
+                    <img
+                      src="./assets/icons/check-square-fill.svg"
+                      alt=""
+                    />Permite Assinatura Digital
+                  </li>
+                  <li>
+                    <img
+                      src="./assets/icons/check-square-fill.svg"
+                      alt=""
+                    />Soluções de Crédito Consolidado
+                  </li>
+                  <li>
+                    <img
+                      src="./assets/icons/check-square-fill.svg"
+                      alt=""
+                    />Taxas e Mensalidades Fixas
+                  </li>
+                  <li>
+                    <img
+                      src="./assets/icons/check-square-fill.svg"
+                      alt=""
+                    />Várias Finalidades
+                  </li>
+                </ul>
+              </div>
+              <div class="detalhe-3">
+                <ul>
+                  <li>
+                    <p>Desde</p>
+                    <span>2015</span>
+                  </li>
+                  <li>
+                    <p>Montantes de Financiamento</p>
+                    <span>30,000€ - 900,000€</span>
+                  </li>
+                  <li>
+                    <p>Prazos de Pagamento</p>
+                    <span>12 - 360 Meses</span>
+                  </li>
+                  <li>
+                    <p>Tempo de Aprovação</p>
+                    <span>24 Horas Úteis</span>
+                  </li>
+                  <li>
+                    <p>TAN</p>
+                    <span>Desde 1,88%</span>
+                  </li>
+                  <li>
+                    <p>TAEG</p>
+                    <span>Desde 2,65%</span>
+                  </li>
+                  <li>
+                    <p>Assinatura Digital</p>
+                    <span>Sim</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="services" id="creditoRapido">
+        <div class="questions">
+          <h1>Porque Deve Escolher o DNB?</h1>
+          <div class="quests">
+            <div class="quest">
+              <img
+                src="./assets/icons/financiamento-credito-pessoal-online-1.svg"
+                alt=""
+              />
+              <h2>45M €</h2>
+              <p>Financiados em 2023.</p>
+            </div>
+            <div class="quest">
+              <img
+                src="./assets/icons/familias-pedem-credito-pessoal-1.svg"
+                alt=""
+              />
+              <h2>+ De 7.000 Portugueses</h2>
+              <p>Ajudados e satisfeitos com os serviços.</p>
+            </div>
+            <div class="quest">
+              <img
+                src="./assets/icons/queixas-credito-pessoal-online-portal-1.svg"
+                alt=""
+              />
+              <h2>0</h2>
+              <p>Reclamações no Portal da Queixa.</p>
+            </div>
+          </div>
+          <div class="informations">
+            <div class="information">
+              <h2>CRÉDITO RÁPIDO</h2>
+              <p>
+                Oferecemos crédito rápido para atender às suas necessidades
+                pessoais e empresariais de forma ágil e segura. Com um processo
+                simplificado e menos burocrático, nosso serviço é ideal para
+                quem precisa de dinheiro com urgência, seja para quitar dívidas,
+                investir em um negócio ou enfrentar emergências inesperadas.
+                Trabalhamos com taxas competitivas e prazos flexíveis,
+                garantindo que você encontre a solução financeira que melhor se
+                adapta ao seu perfil.
+              </p>
+            </div>
+            <div class="information">
+              <h2>TAXAS FIXAS</h2>
+              <p>
+                Oferecemos taxas fixas para crédito pessoal e empresarial, com
+                prazos de até 360 meses, facilitando o seu planejamento
+                financeiro a longo prazo. Com essa opção, você pode dividir o
+                pagamento em parcelas mensais acessíveis que se ajustam ao seu
+                orçamento, sem se preocupar com variações nas taxas de juros ao
+                longo do tempo. Essa modalidade é ideal para quem busca
+                estabilidade e previsibilidade nas finanças, permitindo um
+                controle mais eficaz e tranquilo das despesas.
+              </p>
+            </div>
+            <div class="information">
+              <h2>Soluções Sem Hipotecas</h2>
+              <p>
+                Oferecemos soluções financeiras sem hipotecas, tanto para
+                crédito pessoal quanto empresarial. Proporcionamos alternativas
+                práticas e acessíveis para quem busca financiamento sem
+                comprometer seu patrimônio. Seja para consolidar dívidas,
+                realizar um projeto pessoal ou empresarial, ou enfrentar uma
+                emergência, nossas opções são desenvolvidas para oferecer
+                flexibilidade e segurança. Entendemos que cada cliente tem
+                necessidades únicas, e estamos prontos para criar planos
+                personalizados que se ajustem às suas condições financeiras,
+                garantindo tranquilidade e suporte em cada etapa do processo.
+                Confie em nós para encontrar a solução ideal sem a necessidade
+                de hipotecas.
+              </p>
+            </div>
+          </div>
+          <div class="simula-cred white-box">
+            <h3>Crédito Pessoal e Empresarial Online</h3>
+            <h2 class="sim-cre-h2">Como Funciona a Simulação de Crédito?</h2>
+            <div class="simulations">
+              <div class="simulation">
+                <img src="./assets/icons/u_clipboard-notes.svg" alt="" />
+                <h2>Simule Sem Compromisso</h2>
+                <p>
+                  Utilize nosso simulador de crédito online para pessoal e
+                  empresarial. Informe seus dados e receba uma resposta imediata
+                  sobre sua capacidade de obter um empréstimo, sem qualquer
+                  compromisso.
+                </p>
+              </div>
+              <div class="simulation">
+                <img src="./assets/icons/u_file-check-alt.svg" alt="" />
+                <h2>Submeta Seus Documentos</h2>
+                <p>
+                  Envie seus documentos da forma que preferir: em PDF ou
+                  fotografia. Esse passo é essencial para que possamos
+                  apresentar a melhor proposta de crédito pessoal ou empresarial
+                  para você.
+                </p>
+              </div>
+              <div class="simulation">
+                <img src="./assets/icons/u_folder-heart.svg" alt="" />
+                <h2>Receba a Melhor Proposta</h2>
+                <p>
+                  Após comparar diversas instituições para crédito pessoal e
+                  empresarial online, enviamos a você a melhor proposta
+                  disponível. A decisão final de aceitar o empréstimo é
+                  totalmente sua.
+                </p>
+              </div>
+              <div class="simulation">
+                <img src="./assets/icons/u_money-withdrawal.svg" alt="" />
+                <h2>Receba o Dinheiro na Conta Rapidamente</h2>
+                <p>
+                  Ao optar pelo crédito pessoal ou empresarial, você pode ter o
+                  dinheiro disponível na sua conta em apenas 48 horas úteis, sem
+                  precisar sair de casa. Nosso processo é 100% online, com
+                  assinatura digital, garantindo agilidade e comodidade.
+                </p>
+              </div>
+            </div>
+            <div class="simule-ja simule-ja-2 modalSimulator">SIMULAR JÁ</div>
+          </div>
+        </div>
+      </section>
+      <section class="emprestimos" id="emprestimos">
+        <div class="emprestimos-2">
+          <h3>CRÉDITO PESSOAL e EMPRESARIAL</h3>
+          <h2 class="sim-cred-h2">Tipos de Empréstimo Pessoal e Empresarial</h2>
+          <div class="emprestimos-lista">
+            <div class="emprestimos-3">
+              <div class="emprestimos-03">
+                <h3>Automóvel ou Moto</h3>
+                <p>
+                  Vai comprar um carro ou uma moto? Já considerou um modelo
+                  elétrico? Seja novo ou usado, podemos ajudar você a economizar
+                  na prestação e tornar a compra mais acessível.
+                </p>
+
+                <span class="saibaMais">Saiba Mais</span>
+              </div>
+              <div class="emprestimos-img">
+                <img src="./assets/icons/001-car-1.svg" alt="" />
+              </div>
+            </div>
+            <div class="emprestimos-3">
+              <div class="emprestimos-03">
+                <h3>Obras</h3>
+                <p>
+                  Um <strong>crédito para obras</strong> permite iniciar seu
+                  projeto de renovação ou construção com mais rapidez, mesmo que
+                  você não tenha todo o capital disponível no momento.
+                </p>
+
+                <span class="saibaMais">Saiba Mais</span>
+              </div>
+              <div class="emprestimos-img">
+                <img src="./assets/icons/006-crane.svg" alt="" />
+              </div>
+            </div>
+            <div class="emprestimos-3">
+              <div class="emprestimos-03">
+                <h3>Formação</h3>
+                <p>
+                  Está pensando em cursar uma licenciatura ou um curso
+                  profissional? Com um <strong>crédito estudantil</strong>, você
+                  pode investir na sua formação com confiança e sem hesitações.
+                </p>
+
+                <span class="saibaMais">Saiba Mais</span>
+              </div>
+              <div class="emprestimos-img">
+                <img src="./assets/icons/icone-credito-estudante.svg" alt="" />
+              </div>
+            </div>
+            <div class="emprestimos-3">
+              <div class="emprestimos-03">
+                <h3>Casamento</h3>
+                <p>
+                  Está planejando o casamento dos seus sonhos e prefere não
+                  tocar nas suas economias? Um
+                  <strong>crédito pessoal</strong> pode ser a solução ideal para
+                  tornar seu grande dia realidade sem comprometer suas
+                  poupanças.
+                </p>
+
+                <span class="saibaMais">Saiba Mais</span>
+              </div>
+              <div class="emprestimos-img">
+                <img
+                  src="./assets/icons/credito-para-casamento-icone.svg"
+                  alt=""
+                />
+              </div>
+            </div>
+            <div class="emprestimos-3 hidden">
+              <div class="emprestimos-03">
+                <h3>Férias</h3>
+                <p>
+                  Vai tirar umas férias e prefere não usar suas economias? Este
+                  <strong>crédito pessoal</strong> pode ser a solução ideal para
+                  financiar sua viagem e atender a outras necessidades, sem
+                  comprometer suas poupanças.
+                </p>
+
+                <span class="saibaMais">Saiba Mais</span>
+              </div>
+              <div class="emprestimos-img">
+                <img src="./assets/icons/004-beach.svg" alt="" />
+              </div>
+            </div>
+            <div class="emprestimos-3 hidden">
+              <div class="emprestimos-03">
+                <h3>Crédito Rápido</h3>
+                <p>
+                  Precisa de um crédito online de forma imediata? Explore nossas
+                  soluções de <strong>crédito pessoal rápido</strong>, simule
+                  suas opções e obtenha a melhor proposta de financiamento com
+                  agilidade.
+                </p>
+
+                <span class="saibaMais">Saiba Mais</span>
+              </div>
+              <div class="emprestimos-img">
+                <img
+                  src="./assets/icons/icone-credito-rapido.png.webp"
+                  alt=""
+                />
+              </div>
+            </div>
+            <div class="emprestimos-3 hidden">
+              <div class="emprestimos-03">
+                <h3>Eletrodomésticos e Tecnologia</h3>
+                <p>
+                  Seja para adquirir um único eletrodoméstico ou para renovar
+                  completamente um ambiente, esta é a solução ideal para atender
+                  às suas necessidades.
+                </p>
+
+                <span class="saibaMais">Saiba Mais</span>
+              </div>
+              <div class="emprestimos-img">
+                <img src="./assets/icons/003-iron.svg" alt="" />
+              </div>
+            </div>
+            <div class="emprestimos-3 hidden">
+              <div class="emprestimos-03">
+                <h3>Mobiliário e Decoração</h3>
+                <p>
+                  Seja para a sala, o quarto, o jardim ou qualquer outro
+                  ambiente da sua casa, um
+                  <strong>crédito para mobiliário e decoração</strong> pode ser
+                  a solução perfeita para transformar seu lar de acordo com seu
+                  estilo e necessidades.
+                </p>
+
+                <span class="saibaMais">Saiba Mais</span>
+              </div>
+              <div class="emprestimos-img">
+                <img src="./assets/icons/002-sofa.svg" alt="" />
+              </div>
+            </div>
+            <div class="emprestimos-3 hidden">
+              <div class="emprestimos-03">
+                <h3>Saúde</h3>
+                <p>
+                  Está buscando um empréstimo para uma cirurgia plástica ou para
+                  cobrir consultas médicas? Descubra nossas soluções de crédito
+                  dedicadas à saúde e escolha a opção que melhor atende às suas
+                  necessidades.
+                </p>
+                <span class="saibaMais">Saiba Mais</span>
+              </div>
+              <div class="emprestimos-img">
+                <img src="./assets/icons/icone_credito_saude.svg" alt="" />
+              </div>
+            </div>
+            <div class="emprestimos-3 hidden">
+              <div class="emprestimos-03">
+                <h3>Outros</h3>
+                <p>
+                  Um crédito pessoal pode ser utilizado para diversas
+                  finalidades, e você não precisa especificá-las. Um
+                  <strong>crédito sem finalidade específica</strong> é a solução
+                  ideal para quem busca flexibilidade e privacidade na
+                  utilização dos recursos.
+                </p>
+                <span class="saibaMais">Saiba Mais</span>
+              </div>
+              <div class="emprestimos-img">
+                <img src="./assets/icons/005-packaging.svg" alt="" />
+              </div>
+            </div>
+          </div>
+          <span class="ler-mais">Ler Mais</span>
+        </div>
+      </section>
+      <section class="security" id="informations">
+        <div class="security-2">
+          <div class="security-01">
+            <h1>É Seguro Solicitar Empréstimo Pessoal e Empresarial Online?</h1>
+            <p>
+              Solicitar crédito pessoal ou empresarial online é agora uma
+              alternativa segura e prática, permitindo que você faça tudo sem
+              sair de casa e sem enfrentar longas esperas em balcões.
+            </p>
+            <p>
+              Obter uma
+              <span style="color: #fd7e14">linha de crédito online</span> ou um
+              <strong>empréstimo pessoal ou empresarial online é seguro</strong
+              >, desde que você faça isso através de um intermediário de crédito
+              autorizado e vinculado ao
+              <span style="color: #fd7e14">Banco de Portugal</span>.
+            </p>
+            <p>
+              Ao simular com o DNB,
+              <strong
+                >você pode ter total confiança na privacidade dos seus dados e
+                documentos</strong
+              >. Somos uma marca da Gestlifes, devidamente registrada junto à
+              entidade reguladora.
+            </p>
+            <p>
+              Para assinar o contrato, você pode utilizar a
+              <strong>assinatura digital</strong>, um método seguro e simples
+              que protege suas informações e facilita o processo.
+            </p>
+            <p>
+              Ressaltamos que nosso serviço é totalmente gratuito e sem
+              compromissos. Em nenhum momento pedimos dinheiro pelo nosso
+              suporte.
+            </p>
+          </div>
+          <div class="security-02 shield">
+            <img src="./assets/images/shield-security.png" alt="" />
+          </div>
+        </div>
+        <div class="security-3">
+          <h1>Vantagens de Simular com DNB</h1>
+          <div class="security-03">
+            <div class="vantagem">
+              <div class="vantagens">
+                <div class="vantagem-img">
+                  <img
+                    src="./assets/icons/simulador-credito-pessoal-online.svg"
+                    alt=""
+                  />
+                </div>
+                <h2>Simulação 100% Online</h2>
+                <p>
+                  Com o nosso simulador, você pode solicitar crédito pessoal e
+                  empresarial de forma totalmente online. Utilizando a
+                  assinatura digital, o processo é simples e intuitivo,
+                  permitindo que você obtenha o financiamento necessário sem
+                  sair de casa.
+                </p>
+              </div>
+              <div class="vantagens">
+                <div class="vantagem-img">
+                  <img
+                    src="./assets/icons/simulador-credito-pessoal-concessao.svg"
+                    alt=""
+                  />
+                </div>
+                <h2>Resposta em 24 Horas</h2>
+                <p>
+                  Utilize o nosso simulador online para obter propostas de
+                  crédito pessoal e empresarial com resposta imediata. Após a
+                  aprovação do seu pedido, o financiamento será transferido
+                  rapidamente para a sua conta, garantindo agilidade no
+                  processo.
+                </p>
+              </div>
+              <div class="vantagens">
+                <div class="vantagem-img">
+                  <img
+                    src="./assets/icons/simulador-credito-pessoal-seguro.svg"
+                    alt=""
+                  />
+                </div>
+                <h2>Marca de Confiança</h2>
+                <p>
+                  Nosso simulador é completamente seguro e confiável. Após a
+                  recepção da sua proposta de empréstimo, nossa equipe de
+                  especialistas fará uma análise detalhada do seu pedido e
+                  recomendará a melhor opção de crédito pessoal e empresarial
+                  para atender às suas necessidades específicas.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="simule-ja modalSimulator">Simular Já</div>
+      </section>
+      <section class="security">
+        <div class="security-2">
+          <div class="security-01">
+            <h1>Crédito Pessoal e Empresarial em Portugal</h1>
+            <p>
+              De acordo com o
+              <span style="color: #007272">Banco de Portugal</span>, o crédito
+              pessoal é utilizado para financiar a aquisição de bens e serviços,
+              como equipamentos para o lar ou despesas com educação e saúde.
+            </p>
+            <p>
+              Nos últimos 10 anos, o valor total de crédito ao consumo em
+              Portugal tem apresentado um crescimento constante, subindo
+              <strong
+                >de 4.522 milhões de euros em 2013 para 7.565 milhões de euros
+                em 2023</strong
+              >.
+            </p>
+            <p>
+              Além das diversas instituições financeiras e bancos credenciados,
+              em 2022 <strong>43,9% do valor financiado em Portugal</strong> foi
+              intermediado por entidades de crédito, que desempenham um papel
+              crucial no mercado.
+            </p>
+            <p>
+              Estes dados demonstram que, frequentemente, o empréstimo pessoal é
+              uma solução essencial para os portugueses, permitindo financiar
+              compras de alto valor e enfrentar desafios relacionados ao poder
+              de compra.
+            </p>
+          </div>
+          <div class="security-02 graphic">
+            <img src="./assets/images/grafico.png" alt="" />
+          </div>
+        </div>
+        <div class="security-2">
+          <div class="security-img">
+            <h1>Como Funciona um Crédito Pessoal e Empresarial?</h1>
+            <img src="./assets/images/secretaria.png" alt="" />
+          </div>
+          <div class="security-01">
+            <p>
+              Solicitar um empréstimo pessoal ou empresarial online permite que
+              você avance com seus projetos sem precisar adiar planos ou
+              utilizar suas poupanças.
+            </p>
+            <p>
+              E o melhor de tudo é que você
+              <strong
+                >pode escolher a finalidade mais adequada aos seus
+                objetivos</strong
+              >.
+            </p>
+            <p>
+              De forma geral, ao solicitar um empréstimo pessoal ou empresarial,
+              e dependendo da finalidade, você poderá:
+            </p>
+            <ul>
+              <li>
+                <img src="./assets/icons/check-square-fill.svg" alt="" />Obter
+                financiamento entre 30.000€ e 900.000,00€
+              </li>
+              <li>
+                <img
+                  src="./assets/icons/check-square-fill.svg"
+                  alt=""
+                />Escolher prazos de pagamento que variam de 12 a 360 meses
+              </li>
+              <li>
+                <img
+                  src="./assets/icons/check-square-fill.svg"
+                  alt=""
+                />Concluir o processo de crédito 100% online
+              </li>
+              <li>
+                <img src="./assets/icons/check-square-fill.svg" alt="" />Receber
+                aprovação em até 24 horas úteis
+              </li>
+              <li>
+                <img
+                  src="./assets/icons/check-square-fill.svg"
+                  alt=""
+                />Garantir a liberação do financiamento em até 48 horas úteis
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="simule-ja modalSimulator">SIMULAR JÁ</div>
+      </section>
+      <div class="security security-geral">
+        <div class="security-2">
+          <div class="security-01">
+            <h1>Solicite Seu Crédito Pessoal e Empresarial com Segurança</h1>
+            <p>
+              Um crédito pessoal ou empresarial online pode ser a solução rápida
+              para cobrir uma despesa inesperada ou para impulsionar um projeto
+              importante.
+            </p>
+            <p>
+              No entanto, é fundamental agir com responsabilidade ao solicitar
+              um <strong>empréstimo</strong>. A facilidade de aprovação não deve
+              ser o único critério na sua decisão.
+            </p>
+            <p>
+              Para garantir que você toma uma decisão informada, considere os
+              seguintes pontos ao solicitar seu crédito online:
+            </p>
+            <ul>
+              <li>Escolha uma instituição de crédito licenciada e confiável</li>
+              <li>Compare diferentes ofertas de crédito usando simuladores</li>
+              <li>Leia com atenção a Ficha de Informação Normalizada (FIN)</li>
+              <li>
+                Opte por um crédito que esteja alinhado com sua situação
+                financeira
+              </li>
+              <li>Avalie a possibilidade de contratar um seguro de crédito</li>
+            </ul>
+            <p>
+              Estamos aqui para ajudar você a
+              <strong
+                >solicitar seu crédito pessoal ou empresarial online com
+                responsabilidade e confiança</strong
+              >.
+            </p>
+            <p>
+              Oferecemos um
+              <strong>suporte gratuito, contínuo e personalizado</strong> ao
+              longo de todo o processo, garantindo que você tenha total
+              segurança em cada etapa da aquisição do seu empréstimo online.
+            </p>
+          </div>
+          <div class="security-img second-img">
+            <img src="./assets/images/economize.svg" alt="" />
+          </div>
+        </div>
+        <div class="simule-ja modalSimulator">SIMULAR JÁ</div>
+      </div>
+      <section id="testimonials">
+        <div id="testimonails_content">
+          <h2 class="section-title">Avaliações</h2>
+          <h3 class="section-subtitle">O que os clientes falam sobre nós</h3>
+
+          <div class="feedbacks">
+            <div id="feedback">
+              <img
+                src="./assets/images/testimonial.jpg"
+                alt=""
+                class="feedback-avatar"
+              />
+              <div class="feedback-content">
+                <p>
+                  Maria Silva
+                  <span>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </span>
+                </p>
+                <p>
+                  Fiquei impressionada com a rapidez e a eficiência do serviço.
+                  O processo foi simples e transparente, e consegui o crédito
+                  que precisava sem complicações. Recomendo a todos!
+                </p>
+              </div>
+            </div>
+            <div id="feedback">
+              <img
+                src="./assets/images/testimonial.jpg"
+                alt=""
+                class="feedback-avatar"
+              />
+              <div class="feedback-content">
+                <p>
+                  João Pereira
+                  <span>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </span>
+                </p>
+                <p>
+                  Ótima experiência! O atendimento foi excelente e todas as
+                  minhas dúvidas foram esclarecidas. Consegui o empréstimo com
+                  uma taxa muito competitiva. Muito satisfeito!
+                </p>
+              </div>
+            </div>
+            <div id="feedback">
+              <img
+                src="./assets/images/testimonial.jpg"
+                alt=""
+                class="feedback-avatar"
+              />
+              <div class="feedback-content">
+                <p>
+                  Ana Souza
+                  <span>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </span>
+                </p>
+                <p>
+                  O serviço prestado superou minhas expectativas. A equipe foi
+                  muito atenciosa e profissional. Recebi o crédito rapidamente e
+                  estou muito contente com o resultado. Recomendo de olhos
+                  fechados!
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="rate">
+            <button class="button-rate" onclick="stars()">
+              Ver mais avaliações
+            </button>
+          </div>
+        </div>
+      </section>
     </main>
     <footer>
-        <div class="footer-credits">
-            <div class="footer-atendimento">
-                <h4>Horário de Atendimento:</h4>
-                <p>
-                    Estamos disponíveis para atendimento de segunda a sexta-feira, das 9:30 às 19:00. Se precisar de informações fora desse horário, entraremos em contato no próximo dia útil.
-                </p>
-                
-            </div>
-            <div class="footer-ajuda">
-                <h4>Quantas Pessoas Já Ajudamos?</h4>
-                <p>
-                    Mais de <span style="color: #fd7e14;">7.000 clientes</span> satisfeitos e <span style="color: #fd7e14;">35.000.000€</span> em crédito concedido em todo o país!
-                </p>
+      <div class="footer-credits">
+        <div class="footer-atendimento">
+          <h4>Horário de Atendimento:</h4>
+          <p>
+            Estamos disponíveis para atendimento de segunda a sexta-feira, das
+            9:30 às 19:00. Se precisar de informações fora desse horário,
+            entraremos em contato no próximo dia útil.
+          </p>
+        </div>
+        <div class="footer-ajuda">
+          <h4>Quantas Pessoas Já Ajudamos?</h4>
+          <p>
+            Mais de
+            <span style="color: #fd7e14">7.000 clientes</span> satisfeitos e
+            <span style="color: #fd7e14">35.000.000€</span> em crédito concedido
+            em todo o país!
+          </p>
+        </div>
+      </div>
+      <div class="footer-infos">
+        <div class="foot-info">
+          <p>
+            As informações apresentadas neste site têm apenas caráter
+            informativo e não constituem uma oferta de venda ou solicitação para
+            a compra de qualquer produto mencionado. Os critérios de
+            elegibilidade e os Termos e Condições se aplicam aos produtos
+            descritos. Restrições e limites locais podem ser aplicados conforme
+            o país. Para obter mais detalhes, entre em contato com um
+            representante do DNB.
+          </p>
+        </div>
 
-            </div>
+        <div class="foot-contato">
+          <ul>
+            <li>
+              <img src="./assets/icons/pin-map-fill.svg" alt="" /> 13 Rue
+              Goethe, 1637 Gare Luxembourg, Luxemburgo
+            </li>
+            <li>
+              <img src="./assets/icons/geo-alt-fill.svg" alt="" />R. Campos
+              Bicudo, 98 - 16° andar - Jardim Europa, São Paulo - SP, 04536-010
+            </li>
+            <li>
+              <img src="./assets/icons/envelope-fill.svg" alt="" />
+              info@dnbluxemburg.com
+            </li>
+            <li>
+              <img src="./assets/icons/whatsapp-2.svg" alt="" /> +55 31
+              3582-8296
+            </li>
+          </ul>
         </div>
-        <div class="footer-infos">
-            <div class="foot-info">
-                <p>
-                    As informações apresentadas neste site têm apenas caráter informativo e não constituem uma oferta de venda ou solicitação para a compra de qualquer produto mencionado. Os critérios de elegibilidade e os Termos e Condições se aplicam aos produtos descritos. Restrições e limites locais podem ser aplicados conforme o país. Para obter mais detalhes, entre em contato com um representante do DNB.
-                </p>
-                
-                
-            </div>
-            
-            <div class="foot-contato">
-                <ul>
-                    <li><img src="./assets/icons/pin-map-fill.svg" alt=""> 13 Rue Goethe, 1637 Gare Luxembourg, Luxemburgo</li>
-                    <li><img src="./assets/icons/geo-alt-fill.svg" alt="">R. Campos Bicudo, 98 - 16° andar - Jardim Europa, São Paulo - SP, 04536-010</li>
-                    <li><img src="./assets/icons/envelope-fill.svg" alt=""> info@dnbluxemburg.com</li>
-                    <li><img src="./assets/icons/whatsapp-2.svg" alt=""> +55 31 3582-8296</li>
-                    
-                </ul>
-            </div>
-            
-        </div>
-        <a href="./politicas_privacidade.html" target="_blank" style="text-decoration: none; margin: 10px auto; color: #fff; cursor: pointer;">Acesse a nossa política de privacidade.</a>
-        <hr>
-        <div class="end">
-            <em>&copy; Banco DNB - Desde 2015</em>
-            <img src="./assets/icons/logo.png" alt="">
-        </div>
-        
+      </div>
+      <a
+        href="./politicas_privacidade.html"
+        target="_blank"
+        style="
+          text-decoration: none;
+          margin: 10px auto;
+          color: #fff;
+          cursor: pointer;
+        "
+        >Acesse a nossa política de privacidade.</a
+      >
+      <hr />
+      <div class="end">
+        <em>&copy; Banco DNB - Desde 2015</em>
+        <img src="./assets/icons/logo.png" alt="" />
+      </div>
     </footer>
-    <a href="https://wa.me/553135828296?text=Ola,%20quero%20realizar%20uma%20simulação%20de crédito pessoal e empresarial..." class="btn-whatsapp" target="_blank" data-aos="zoom-in-up" data-aos-delay="400">
-        <img src="assets/icons/whatssapp.svg" alt="Botão whatsapp">
-        <span class="tooltip-text">Fazer contato.</span>
+    <a
+      href="https://wa.me/553135828296?text=Ola,%20quero%20realizar%20uma%20simulação%20de crédito pessoal e empresarial..."
+      class="btn-whatsapp"
+      target="_blank"
+      data-aos="zoom-in-up"
+      data-aos-delay="400"
+    >
+      <img src="assets/icons/whatssapp.svg" alt="Botão whatsapp" />
+      <span class="tooltip-text">Fazer contato.</span>
     </a>
     <div id="myModal" class="modal">
-        
-            
-            <!-- Formulário Dentro do Modal -->
-            <form action="./php/enviar_email.php" method="POST" class="formm modal-content" id="contact-form">
-                <span class="close">&times;</span>
-                <h2>Faça uma Simulação</h2>
-            
-                <label for="nome">Nome:</label><br>
-                <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required><br><br>
-            
-                <label for="email">Email:</label><br>
-                <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required><br><br>
-            
-                <label for="celular">Telemóvel:</label><br>
-                <input type="tel" id="celular" name="celular" placeholder="Digite seu telemóvel" required><br><br>
-            
-                <label for="valor">Valor:</label><br>
-                <input type="text" placeholder="Insira o valor desejado" id="valor" name="valor" required><br><br>
-            
-                <label for="mensagem">Mensagem:</label><br>
-                <textarea rows="5" cols="40" id="mensagem" name="mensagem" placeholder="Digite sua mensagem" required></textarea><br><br>
-            
-                <input class="simule-ja" type="submit" value="Enviar">
-            </form>
-            
-        
+      <!-- Formulário Dentro do Modal -->
+      <form
+        action="./php/enviar_email.php"
+        method="POST"
+        class="formm modal-content"
+        id="contact-form"
+      >
+        <span class="close">&times;</span>
+        <h2>Faça uma Simulação</h2>
+
+        <label for="nome">Nome:</label><br />
+        <input
+          type="text"
+          id="nome"
+          name="nome"
+          placeholder="Digite seu nome"
+          required
+        /><br /><br />
+
+        <label for="email">Email:</label><br />
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Digite seu e-mail"
+          required
+        /><br /><br />
+
+        <label for="celular">Telemóvel:</label><br />
+        <input
+          type="tel"
+          id="celular"
+          name="celular"
+          placeholder="Digite seu telemóvel"
+          required
+        /><br /><br />
+
+        <label for="valor">Valor:</label><br />
+        <input
+          type="text"
+          placeholder="Insira o valor desejado"
+          id="valor"
+          name="valor"
+          required
+        /><br /><br />
+
+        <label for="mensagem">Mensagem:</label><br />
+        <textarea
+          rows="5"
+          cols="40"
+          id="mensagem"
+          name="mensagem"
+          placeholder="Digite sua mensagem"
+          required
+        ></textarea
+        ><br /><br />
+
+        <input class="simule-ja" type="submit" value="Enviar" />
+      </form>
     </div>
     <script src="script.js"></script>
-    
-</body>
+  </body>
 </html>
